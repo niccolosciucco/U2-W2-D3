@@ -1,0 +1,17 @@
+main {
+  article {
+    margin-top: 2em;
+    display: flex;
+    gap: 1em;
+    justify-content: center;
+
+    div {
+      flex: 1;
+
+      img {
+        width: 100%;
+        border-radius: $border-radius-soft;
+      }
+    }
+  }
+}
